@@ -1,5 +1,3 @@
-# Documentation 
-
 ## Inference
 
 ### `__init__(model_name: str, device: str = "cuda:0", logging: bool = False, **kwargs)`
