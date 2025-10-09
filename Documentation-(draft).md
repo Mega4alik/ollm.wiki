@@ -20,7 +20,8 @@ Load or download the model weights.
 ---
 
 ### `offload_layers_to_cpu(layers_num: int)`
-Offload a specified number of transformer layers from Disk to CPU. This will make load layer weights to GPU from CPU instead of SSD and speed up the Inference, because we reload weights for forward pass (single token generation). 
+Offload a specified number of transformer layers from disk to CPU memory. This allows layer weights to be loaded from CPU RAM instead of the SSD, significantly improving inference speed. For example, Llama3-8B has 32 layers, each approximately 0.46 GB (~15 GB / 32). We strongly recommend keeping at least 6 GB of RAM free for the operating system and background processes.
+
 
 **Parameters**  
 - `layers_num` (*int*): Number of layers to move from GPU to CPU.  
