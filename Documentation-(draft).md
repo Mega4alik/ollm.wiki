@@ -24,12 +24,12 @@ Offload a specified number of transformer layers from disk to CPU memory. This a
 
 
 **Parameters**  
-- `layers_num` (*int*): Number of layers to move from GPU to CPU.  
+- `layers_num` (*int*): Number of layers to keep on CPU.  
 
 ---
 
 ### `DiskCache(cache_dir: str)`
-Create and manage disk-based key/value cache for long context inference.  
+Create and manage disk-based (SSD strongly recommended) key/value cache for long context inference.  
 
 **Parameters**  
 - `cache_dir` (*str*): Directory to store serialized KV tensors.  
